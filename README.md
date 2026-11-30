@@ -2,6 +2,10 @@
 
 A beginner-friendly command-line expense tracking application built using Python and SQLite. It helps users record, view, search, update, and delete their daily expenses while providing useful spending summaries.
 
+## Application Screenshot
+
+![Personal Expense Tracker](screenshots/expense-tracker-screenshot.png)
+
 ## Features
 
 - Add new expenses with amount, category, description, and date.
@@ -39,7 +43,7 @@ python-sql-expense-tracker/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/zealnewar1/python-sql-expense-tracker.git
 ```
 
 ### 2. Navigate to the project directory
